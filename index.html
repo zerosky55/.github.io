@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>zerosky55 | GitHub 个人主页</title>
+    <meta
+      name="description"
+      content="个人资料、项目代码、技术栈和联系方式展示主页。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="返回首页">
+        <span class="brand-mark">YN</span>
+        <span>zerosky55</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#projects">项目</a>
+        <a href="#code">代码</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="个人介绍">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">GitHub Profile & Project Portfolio</p>
+          <h1>你好，我是 zerosky55</h1>
+          <p class="hero-copy">
+            我专注于前端开发、开源项目和实用工具构建。这里集中展示我的个人资料、项目代码、技术实验和最近在做的作品。
+          </p>
+          <div class="hero-actions" aria-label="主要链接">
+            <a class="button primary" href="https://github.com/zerosky55" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+            <a class="button secondary" href="#projects">查看项目</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="profile-band" id="about">
+        <div class="profile-grid">
+          <aside class="profile-summary" aria-label="个人资料摘要">
+            <div class="avatar" aria-hidden="true">YN</div>
+            <h2>zerosky55</h2>
+            <p class="handle">@zerosky55</p>
+            <p>
+              开发者 / 学习者 / 代码创作者。喜欢把想法做成可运行、可维护、能持续迭代的小产品。
+            </p>
+            <div class="profile-stats" aria-label="GitHub 数据">
+              <span><strong>12</strong> 项目</span>
+              <span><strong>36</strong> 提交</span>
+              <span><strong>5</strong> 技术栈</span>
+            </div>
+          </aside>
+
+          <div class="about-content">
+            <p class="section-kicker">About</p>
+            <h2>把学习过程沉淀成作品</h2>
+            <p>
+              这个主页适合放在 GitHub Pages，也可以作为你的个人介绍入口。你可以在这里写你的方向、学校或工作经历、正在学习的技术，以及你希望别人优先看到的项目。
+            </p>
+            <div class="skills" aria-label="技能标签">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>Node.js</span>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker">Projects</p>
+          <h2>精选项目</h2>
+        </div>
+
+        <div class="project-toolbar" aria-label="项目筛选">
+          <button class="filter is-active" type="button" data-filter="all">全部</button>
+          <button class="filter" type="button" data-filter="web">网页</button>
+          <button class="filter" type="button" data-filter="tool">工具</button>
+          <button class="filter" type="button" data-filter="study">学习</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-meta">
+              <span>Web</span>
+              <span>HTML / CSS / JS</span>
+            </div>
+            <h3>个人主页模板</h3>
+            <p>
+              一个适合 GitHub Pages 的个人主页，包含个人资料、项目展示、代码入口和联系方式。
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/zerosky55/profile-homepage" target="_blank" rel="noreferrer">源码</a>
+              <a href="#" aria-label="个人主页模板演示链接">演示</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="tool">
+            <div class="project-meta">
+              <span>Tool</span>
+              <span>JavaScript</span>
+            </div>
+            <h3>任务管理小工具</h3>
+            <p>
+              用浏览器本地存储实现任务记录、状态切换和进度统计，适合作为练习项目继续扩展。
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/zerosky55/task-tool" target="_blank" rel="noreferrer">源码</a>
+              <a href="#" aria-label="任务管理小工具演示链接">演示</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="study">
+            <div class="project-meta">
+              <span>Study</span>
+              <span>Notes</span>
+            </div>
+            <h3>前端学习笔记</h3>
+            <p>
+              整理 HTML、CSS、JavaScript、Git 和部署流程，把知识点和可运行示例放在同一个仓库。
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/zerosky55/frontend-notes" target="_blank" rel="noreferrer">源码</a>
+              <a href="#" aria-label="前端学习笔记阅读链接">阅读</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="code-section" id="code">
+        <div class="code-copy">
+          <p class="section-kicker">Code</p>
+          <h2>项目代码入口</h2>
+          <p>
+            你可以把常用仓库、代表性代码片段或最近维护的项目放在这里，让访问者快速了解你的编码风格和项目方向。
+          </p>
+        </div>
+        <pre class="code-block"><code>const profile = {
+  name: "zerosky55",
+  github: "zerosky55",
+  focus: ["Web Development", "Open Source", "Creative Tools"],
+  currentProject: "building useful things"
+};</code></pre>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading">
+          <p class="section-kicker">Contact</p>
+          <h2>找到我</h2>
+        </div>
+        <div class="contact-links">
+          <a href="https://github.com/zerosky55" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="mailto:you@example.com">Email</a>
+          <a href="https://www.linkedin.com/in/your-name" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> zerosky55</span>
+      <a href="#home">回到顶部</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
